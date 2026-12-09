@@ -79,6 +79,16 @@
           {"setId": "chr_0", "id": 42 }
         ],
         "Uncommon": [
+          {"setId": "chr_0", "id": 43 },
+          {"setId": "chr_0", "id": 44 },
+          {"setId": "chr_0", "id": 45 },
+          {"setId": "chr_0", "id": 46 },
+          {"setId": "chr_0", "id": 47 },
+          {"setId": "chr_0", "id": 48 },
+          {"setId": "chr_0", "id": 49 },
+          {"setId": "chr_0", "id": 50 },
+          {"setId": "chr_0", "id": 51 },
+          {"setId": "chr_0", "id": 52 }
         ],
         "Rare": [
         ],

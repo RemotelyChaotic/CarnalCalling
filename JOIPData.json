@@ -1167,6 +1167,26 @@
             ]
         },
         {
+            "sName": "FlashIcon",
+            "sPath": "pfs:Images/CardGame/Icons/FlashIcon.svg",
+            "sResourceBundle": "",
+            "sSource": "",
+            "sSubType": "svg",
+            "type": 0,
+            "vsResourceTags": [
+            ]
+        },
+        {
+            "sName": "FlashIconNoBorder",
+            "sPath": "pfs:Images/CardGame/Icons/FlashIconNoBorder.svg",
+            "sResourceBundle": "",
+            "sSource": "",
+            "sSubType": "svg",
+            "type": 0,
+            "vsResourceTags": [
+            ]
+        },
+        {
             "sName": "FogOfWar.qml",
             "sPath": "pfs:CarnalCallingQml/FogOfWar.qml",
             "sResourceBundle": "",

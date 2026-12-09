@@ -1,0 +1,108 @@
+
+Ass:        
+  Ass:        -
+  Chest:      -
+  Face:       ?
+  Genitals m: rare        Anal Plunge
+  Hoof:       -
+  Horn:       ?
+  Mouth:      ?
+  Nipple:     -
+  Wing:       -
+Chest:      
+  Ass:        -
+  Chest:      ?
+  Face:       ?
+  Genitals m: uncommon    Crotch Job
+  Hoof:       -
+  Horn:       -
+  Mouth:      ?
+  Nipple:     -
+  Wing:       -
+Face:       
+  Ass:        rare        Ponut Worship
+  Chest:      uncommon    Kiss Chest
+  Face:       uncommon    Mesmerize
+  Genitals m: rare        Dick Worship
+  Genitals f: rare        Juicy Cheeks
+  Hoof:       -
+  Horn:       -
+  Mouth:      -
+  Nipple:     ?
+  Wing:       ?
+Genitals:   
+  Ass m:      rare        Buttfuck
+  Ass f:      mythic      Naughty Scissor
+  Chest m:    epic        Crotch-Fuck
+  Chest f:    epic        Pillowy Rubs
+  Face m:     common      Face-Slap
+  Face f:     common      Juice Marking
+  Genitals mm: uncommon   Swordplay
+  Genitals mf: common     The Classic
+  Genitals fm: common     Dick Ride
+  Genitals ff: uncommon   Scissors
+  Hoof m:     rare        Froggy Fun
+  Hoof f:     rare        Hoof-Grind
+  Horn m:     epic        Magic Rods
+  Horn f:     epic        Sparkling Plunge
+  Mouth m:    common      Facefuck
+  Mouth f:    common      On Mute
+  Nipple m:   uncommon    Nipple Play
+  Nipple f:   uncommon    Clitty Nips
+  Wing m:     rare        The Buzzer
+  Wing f:     rare        Wing Sweetspot
+Hoof:       
+  Ass:        rare        Ponut Stretching
+  Chest:      common      Sensual Chest Rub
+  Face:       -
+  Genitals:   common      Stroke Inner Thighs
+  Genitals m: common      Hoofjob
+  Genitals f: common      Hoffing Off
+  Hoof:       -
+  Horn:       uncommon    Hornjob
+  Mouth:      common      Share Juices
+  Nipple:     common      Nipple Rub
+  Wing:       uncommon    Wing Massage
+Horn:       
+  Ass:        epic        The Puppet
+  Chest:      uncommon    Magical Massage
+  Face:       -
+  Genitals m: common      Magic Job
+  Genitals f: common      Buzz Off
+  Hoof:       uncommon    Tickle Attack
+  Horn:       mythic      Crossing Beams
+  Mouth:      rare        Magic Phallus
+  Nipple:     uncommon    Nipple Tweak
+  Wing:       ?
+Mouth:      
+  Ass:        epic        Ponut Noms
+  Chest:      uncommon    Sensual Lick
+  Face:       common      Nibble Ears
+  Genitals:   common      Sensual Lick
+  Genitals m: common      Succ
+  Genitals f: common      Licc
+  Hoof:       uncommon    Hoof Worship
+  Horn:       common      Spicy Succ
+  Mouth:      common      Kiss
+  Nipple:     common      Nipple Succ
+  Wing:       rare        Wing Based
+Nipple:     
+  Ass:        -
+  Chest:      -
+  Face:       ?
+  Genitals:   ?
+  Hoof:       ?
+  Horn:       ?
+  Mouth:      rare        Nursing
+  Nipple:     ?
+  Wing:       ?
+Wing:       
+  Ass:        ?
+  Chest:      ?
+  Face:       ?
+  Genitals:   ?
+  Hoof:       ?
+  Horn:       ?
+  Mouth:      ?
+  Nipple:     ?
+  Wing:       ?

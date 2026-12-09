@@ -135,12 +135,27 @@ AI:
 -----------------------------------------------------------------
 
 Stats balance:
+
+- Social:
+  Common: Draw +- 1-2; Combo 1-2
+  Uncommon: Draw +- 1-2; Combo 1-2; + effect
+  Rare: Draw 2-3; Combo 2-3; + effect combo enabler
+  Epic: Draw 2-3; Combo 2-3; + Race-specific effect
+  Mythic: Draw 3-x; Combo 3-x; + Race-specific stronger effect
+
 - Action: 
   Common: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + mod
-  Uncommon: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 5 + mod
-  Rare: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + + 5 mod + Effect
-  Epic: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 10 + mod + Effect
-  Mythic: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 15 mod + Effect
+  Uncommon: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + mod + Effect
+  Rare: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 5 mod + Effect Combo
+  Epic: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 10 + mod + Effect Combo or Race-Specific
+  Mythic: DamageBase = (time * 2 / 3) * (bpm / 30) - (time - cooldown) / 2 + 15 mod + Effect Combo or Race-Specific
+
+Effects balance:
+- Common: Effects with low/no yield or negative / random outcome
+- Uncommon: Effects that are strictly positive / skewed towards positive
+- Rare: Positive effects no negatives or very strong positive with negative or combo enablers
+- Epic: Only positive effects that are faction specific
+- Mythic: Unique effects
 
 -----------------------------------------------------------------
 1 Game = Date:

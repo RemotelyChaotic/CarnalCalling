@@ -61,6 +61,12 @@
       "text": "Female gendered card or effect."
     },
     {
+      "id": "flash",
+      "name": "Flash",
+      "image": "FlashIconNoBorder",
+      "text": "The card can be played regardless of cooldown period."
+    },
+    {
       "id": "male",
       "name": "Male",
       "image": "GenderIconMaleNoBorder",

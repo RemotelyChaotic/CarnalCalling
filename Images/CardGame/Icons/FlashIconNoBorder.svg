@@ -14,10 +14,10 @@
    id="svg5"
    xml:space="preserve"
    inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)"
-   sodipodi:docname="ComboIconNoBorder.svg"><metadata
+   sodipodi:docname="FlashIconNoBorder.svg"><metadata
      id="metadata7"><rdf:RDF><cc:Work
          rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><sodipodi:namedview
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title /></cc:Work></rdf:RDF></metadata><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#000000"
@@ -31,10 +31,10 @@
      inkscape:zoom="5.9081369"
      inkscape:cx="26.150376"
      inkscape:cy="38.083071"
-     inkscape:window-width="1904"
+     inkscape:window-width="944"
      inkscape:window-height="1113"
-     inkscape:window-x="1"
-     inkscape:window-y="9"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1"
      inkscape:document-rotation="0" /><defs
@@ -42,7 +42,7 @@
      inkscape:label="Ebene 1"
      inkscape:groupmode="layer"
      id="layer1"><path
-       style="fill:#8e00ff;stroke-width:1.5;fill-opacity:1;stroke:none;stroke-opacity:1"
-       d="m 17.342674,49.223381 c 2.315083,-6.910982 4.212447,-12.646221 4.216373,-12.744946 -3.29432,-0.03905 -8.638337,0.0083 -11.8806318,-0.01439 C 13.846341,24.02333 17.01803,14.202036 21.49436,0.830595 27.98559,0.856083 35.300681,0.9607078 42.245291,0.8826 c -2.10869,6.3039325 -3.737772,11.588896 -5.825167,18.330299 6.805062,0.08489 10.965505,-0.102164 17.901461,-0.07379 -13.283753,14.478015 -26.678604,28.852865 -40.065728,43.235094 -2.228176,2.177283 -0.728591,0.527255 3.086817,-13.149878 z"
+       style="fill:#ffff00;fill-opacity:1;stroke:none;stroke-width:1.5;stroke-opacity:1"
+       d="M 46.657326,49.223381 C 44.342243,42.312399 42.444879,36.57716 42.440953,36.478435 c 3.29432,-0.03905 8.638337,0.0083 11.880632,-0.01439 C 50.153659,24.02333 46.98197,14.202036 42.50564,0.830595 36.01441,0.856083 28.699319,0.9607078 21.754709,0.8826 c 2.10869,6.3039325 3.737772,11.588896 5.825167,18.330299 -6.805062,0.08489 -10.965505,-0.102164 -17.9014608,-0.07379 13.2837528,14.478015 26.6786038,28.852865 40.0657278,43.235094 2.228176,2.177283 0.728591,0.527255 -3.086817,-13.149878 z"
        id="path248"
        sodipodi:nodetypes="ccccccccc" /></g></svg>

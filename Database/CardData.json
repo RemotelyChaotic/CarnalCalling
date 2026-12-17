@@ -6129,7 +6129,7 @@
             ],
             "args": [
               "damage.value = 5 + upgrade.level",
-              "damage.display = '' + damage.value",
+              "damage.display = '' + damage.value"
             ]
           }
         ]
@@ -7401,6 +7401,135 @@
         ]
       },
       "stealth": 0
-    }
+    },
+    {
+      "id": 71,
+      "setId": "chr_0",
+      "title": "",
+      "description": "",
+      "style": 0,
+      "layout": "CardDelegate.qml",
+      "background": "",
+      "image": "Test",
+      "faction": "Changeling",
+      "cardType": "Social",
+      "cooldown": {
+        "value": 10,
+        "display": "10s"
+      },
+      "time": {
+        "value": 10,
+        "display": "10s"
+      },
+      "bpm": {
+        "value": 0,
+        "display": ""
+      },
+      "edge": {
+        "value": 0,
+        "display": ""
+      },
+      "combo": {
+        "value": 1,
+        "display": "1"
+      },
+      "draw": {
+        "value": 1,
+        "display": "1"
+      },
+      "damage": {
+        "value": 0,
+        "display": ""
+      },
+      "rarity": "Common",
+      "artist": "RemotelyChaotic @ 2026",
+      "tags": [
+        "card:changeling"
+      ],
+      "effects": {
+        "onDraw": [],
+        "onPrePlay": [],
+        "onPlay": [
+          {
+            "name": "combo",
+            "targets": [
+              "self"
+            ],
+            "args": []
+          },
+          {
+            "name": "draw_method",
+            "targets": [
+              "self"
+            ],
+            "args": [
+              "topdeck"
+            ]
+          }
+        ],
+        "onDiscard": []
+      },
+      "self": {
+        "slot": "None",
+        "gendering": 0
+      },
+      "other": {
+        "slot": "None",
+        "gendering": 0
+      },
+      "upgrade": {
+        "level": 0,
+        "onUpgrade": [
+          {
+            "name": "modify_value",
+            "targets": [
+              "self"
+            ],
+            "args": [
+              ""
+            ]
+          }
+        ]
+      },
+      "stealth": 0
+    },
+
+    Ass:
+      Genitals m: rare        Anal Plunge
+    Face:
+      Ass:        rare        Ponut Worship
+      Genitals m: rare        Dick Worship
+      Genitals f: rare        Juicy Cheeks
+    Genitals:
+      Ass m:      rare        Buttfuck
+      Hoof m:     rare        Froggy Fun
+      Hoof f:     rare        Hoof-Grind
+      Wing m:     rare        The Buzzer
+      Wing f:     rare        Wing Sweetspot
+    Hoof:
+      Ass:        rare        Ponut Stretching
+    Horn:
+      Mouth:      rare        Magic Phallus
+    Mouth:
+      Wing:       rare        Wing Based
+    Nipple:
+      Mouth:      rare        Nursing
+
+
+    Genitals:
+      Chest m:    epic        Crotch-Fuck
+      Chest f:    epic        Pillowy Rubs
+      Horn m:     epic        Magic Rods
+      Horn f:     epic        Sparkling Plunge
+    Horn:
+      Ass:        epic        The Puppet
+    Mouth:
+      Ass:        epic        Ponut Noms
+
+
+    Genitals:
+      Ass f:      mythic      Naughty Scissor
+    Horn:
+      Horn:       mythic      Crossing Beams
   ]
 }

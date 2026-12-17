@@ -182,7 +182,7 @@ Item {
             locCard = getCard(idOrCard, setId);
         }
 
-        if (null == locCard.tags) {
+        if (null == locCard || null == locCard.tags) {
             return null;
         }
         let cardType = locCard.tags.find((t) => t.startsWith(tagCard + ":"));

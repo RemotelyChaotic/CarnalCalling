@@ -135,17 +135,20 @@ Rectangle {
                              card.self.slot + ";" + card.rarity + ";" +
                              genderStrings[card.self.gendering] + ";" + genderStrings[card.other.gendering] + ";" +
                              card.tags.join(";");
-            addTimer.itemsToAdd.push({
-                                 "enabled": true,
-                                 "cardData": card,
-                                 "cardViewElems": repository.getCardViewElements(card),
-                                 "cardLayout": card.layout,
-                                 "cardCount": cardData.count,
-                                 "cardCountColor": StyleParams.textColorMenu,
-                                 "projId": currentlyLoadedProject.id,
-                                 "cardFilter": cardFilter,
-                                 "orderId": cardKey(cardData.setId, cardData.id)
-                            });
+            let cardViewElems = repository.getCardViewElements(card);
+            if (null != cardViewElems) {
+                addTimer.itemsToAdd.push({
+                                     "enabled": true,
+                                     "cardData": card,
+                                     "cardViewElems": cardViewElems,
+                                     "cardLayout": card.layout,
+                                     "cardCount": cardData.count,
+                                     "cardCountColor": StyleParams.textColorMenu,
+                                     "projId": currentlyLoadedProject.id,
+                                     "cardFilter": cardFilter,
+                                     "orderId": cardKey(cardData.setId, cardData.id)
+                                });
+            }
         }
     }
 
